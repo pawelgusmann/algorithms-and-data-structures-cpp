@@ -12,9 +12,9 @@ I 11
 L 11
 D 11
 L 11
-```text
+```
 ### Wynik:
 ```text
 11 exist
 11 not exist
-```text
+```
