@@ -2,8 +2,8 @@
 Program w C++ przechowuje klucze całkowite w drzewie trie. Obsługuje wstawianie, wyszukiwanie i usuwanie kluczy oraz wypisywanie drzewa w kolejności preorder.
 ## Uruchomienie
 Otwórz aisd_Dynamic_sparse_table.sln w Visual Studio z narzędziami C++. Po uruchomieniu wklej dane do konsoli. Nagłówek zawiera liczbę operacji, zakres kluczy oraz liczbę dzieci korzenia i pozostałych węzłów.
-```text
 ### Wejscie:
+```text
 5
 0 100
 4 2
